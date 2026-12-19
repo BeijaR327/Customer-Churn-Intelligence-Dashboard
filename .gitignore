@@ -1,6 +1,0 @@
-.venv/
-__pycache__/
-outputs/heldout_scores.csv
-outputs/retention.sqlite
-outputs/run_log.txt
-dashboard.html
