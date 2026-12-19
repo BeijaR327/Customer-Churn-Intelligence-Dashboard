@@ -1,0 +1,190 @@
+{
+  "quality": {
+    "rows": 10127,
+    "columns": 21,
+    "missing_cells": 0,
+    "duplicate_customer_ids": 0,
+    "dataset_sha256": "bbf1024168c06f2286dc2b4aed4c7f190d12007f0c3739cad1f3b5df097428d3"
+  },
+  "population_churn": 1627,
+  "population_rate": 0.1606596227905599,
+  "split": {
+    "train": 6076,
+    "validation": 2025,
+    "test": 2026
+  },
+  "validation": [
+    {
+      "model": "Logistic regression",
+      "roc_auc": 0.924966515837104,
+      "average_precision": 0.7744945447613055,
+      "precision": 0.7848605577689243,
+      "recall": 0.6061538461538462,
+      "f1": 0.6840277777777778,
+      "brier": 0.06826351778870461,
+      "confusion": [
+        [
+          1646,
+          54
+        ],
+        [
+          128,
+          197
+        ]
+      ]
+    },
+    {
+      "model": "Random forest",
+      "roc_auc": 0.984047963800905,
+      "average_precision": 0.9359466214871773,
+      "precision": 0.8848684210526315,
+      "recall": 0.8276923076923077,
+      "f1": 0.8553259141494436,
+      "brier": 0.03476514327976592,
+      "confusion": [
+        [
+          1665,
+          35
+        ],
+        [
+          56,
+          269
+        ]
+      ]
+    },
+    {
+      "model": "Gradient boosting",
+      "roc_auc": 0.9891276018099546,
+      "average_precision": 0.9504260676282666,
+      "precision": 0.9141914191419142,
+      "recall": 0.8523076923076923,
+      "f1": 0.8821656050955414,
+      "brier": 0.02721857579965555,
+      "confusion": [
+        [
+          1674,
+          26
+        ],
+        [
+          48,
+          277
+        ]
+      ]
+    }
+  ],
+  "champion": "Gradient boosting",
+  "threshold": 0.3645261007137978,
+  "test": {
+    "roc_auc": 0.9896156622158067,
+    "average_precision": 0.9549846700848929,
+    "precision": 0.8934169278996865,
+    "recall": 0.8742331288343558,
+    "f1": 0.8837209302325582,
+    "brier": 0.029017202335758833,
+    "confusion": [
+      [
+        1666,
+        34
+      ],
+      [
+        41,
+        285
+      ]
+    ]
+  },
+  "test_actual_churn": 326,
+  "top_decile": {
+    "count": 203,
+    "churners": 200,
+    "capture": 0.6134969325153374,
+    "lift": 6.122880715645683
+  },
+  "features": [
+    {
+      "feature": "Total_Trans_Ct",
+      "importance": 0.5106302802985966
+    },
+    {
+      "feature": "Total_Trans_Amt",
+      "importance": 0.2767578789491411
+    },
+    {
+      "feature": "Total_Revolving_Bal",
+      "importance": 0.06369314441057487
+    },
+    {
+      "feature": "Total_Relationship_Count",
+      "importance": 0.056799018018365545
+    },
+    {
+      "feature": "Total_Amt_Chng_Q4_Q1",
+      "importance": 0.029061815606296282
+    },
+    {
+      "feature": "Total_Ct_Chng_Q4_Q1",
+      "importance": 0.015841616032055878
+    },
+    {
+      "feature": "Contacts_Count_12_mon",
+      "importance": 0.013424241755293184
+    },
+    {
+      "feature": "Months_Inactive_12_mon",
+      "importance": 0.01156335621462031
+    },
+    {
+      "feature": "Months_on_book",
+      "importance": 0.010958227681363045
+    },
+    {
+      "feature": "Credit_Limit",
+      "importance": 0.003214069064638133
+    },
+    {
+      "feature": "Avg_Open_To_Buy",
+      "importance": 0.0016474439598316293
+    },
+    {
+      "feature": "Avg_Utilization_Ratio",
+      "importance": 0.0009146998157718208
+    },
+    {
+      "feature": "Card_Category",
+      "importance": -0.000449250663543251
+    }
+  ],
+  "calibration": [
+    {
+      "predicted": 0.0027949676739334383,
+      "observed": 0.0
+    },
+    {
+      "predicted": 0.004456492989057462,
+      "observed": 0.0
+    },
+    {
+      "predicted": 0.006017169142018266,
+      "observed": 0.0
+    },
+    {
+      "predicted": 0.008469271043097451,
+      "observed": 0.0
+    },
+    {
+      "predicted": 0.015313384155112965,
+      "observed": 0.0
+    },
+    {
+      "predicted": 0.0398149943577727,
+      "observed": 0.023715415019762844
+    },
+    {
+      "predicted": 0.2624802746510364,
+      "observed": 0.30039525691699603
+    },
+    {
+      "predicted": 0.911273701236592,
+      "observed": 0.9606299212598425
+    }
+  ]
+}
